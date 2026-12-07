@@ -1,5 +1,5 @@
 {
-    "actualizado":  "27 de noviembre de 2026",
+    "actualizado":  "7 de diciembre de 2026",
     "referencia":  "Cada destino muestra su salida más barata de 7 noches desde Buenos Aires",
     "whatsapp":  "5492314551744",
     "instagram":  "matimarcileseviajes",
@@ -25,7 +25,7 @@
                                               "tipo":  "Hotel con desayuno",
                                               "hotel":  "Hotel Maracas",
                                               "estrellas":  2,
-                                              "precio":  747,
+                                              "precio":  762,
                                               "codigo":  "PC1"
                                           },
                                           {
@@ -39,7 +39,7 @@
                                               "tipo":  "Hotel solo alojamiento",
                                               "hotel":  "Apartments Bavaro Green - Punta Cana",
                                               "estrellas":  3,
-                                              "precio":  770,
+                                              "precio":  769,
                                               "codigo":  "PC3"
                                           },
                                           {
@@ -51,16 +51,16 @@
                                           },
                                           {
                                               "tipo":  "Pensión completa",
-                                              "hotel":  "Grand Bávaro Princess",
-                                              "estrellas":  5,
-                                              "precio":  1983,
+                                              "hotel":  "AC Hotel by Marriott Punta Cana",
+                                              "estrellas":  4,
+                                              "precio":  2353,
                                               "codigo":  "PC5"
                                           },
                                           {
                                               "tipo":  "Media pensión",
                                               "hotel":  "AC Hotel by Marriott",
                                               "estrellas":  4,
-                                              "precio":  1969,
+                                              "precio":  2087,
                                               "codigo":  "PC6"
                                           }
                                       ]
@@ -78,7 +78,7 @@
                                   ],
                          "desc":  "Ciudad amurallada, calles de colores y playas caribeñas a minutos del centro.",
                          "incluye":  "Vuelo ida y vuelta + 7 noches",
-                         "salida":  "Salida 08/03/2027 desde Buenos Aires, regreso 15/03",
+                         "salida":  "Salida 19/04/2027 desde Buenos Aires, regreso 26/04",
                          "opciones":  [
                                           {
                                               "tipo":  "Hotel solo alojamiento",
@@ -89,37 +89,37 @@
                                           },
                                           {
                                               "tipo":  "Apartamento",
-                                              "hotel":  "Apartment With Great View Near Beach & Walled City",
+                                              "hotel":  "Apartment With Great View Near Beach \u0026 Walled City",
                                               "estrellas":  2,
                                               "precio":  859,
                                               "codigo":  "CA2"
                                           },
                                           {
                                               "tipo":  "Hotel con desayuno",
-                                              "hotel":  "Hotel Avadia Del Mar",
+                                              "hotel":  "Venido Del Mar Neymar",
                                               "estrellas":  3,
-                                              "precio":  794,
+                                              "precio":  755,
                                               "codigo":  "CA3"
                                           },
                                           {
                                               "tipo":  "Media pensión",
                                               "hotel":  "Pop Art Hotel CLC Mamonal",
                                               "estrellas":  3,
-                                              "precio":  919,
+                                              "precio":  918,
                                               "codigo":  "CA4"
                                           },
                                           {
                                               "tipo":  "All inclusive",
                                               "hotel":  "Hotel Cartagena Plaza",
                                               "estrellas":  4,
-                                              "precio":  1159,
+                                              "precio":  1170,
                                               "codigo":  "CA5"
                                           },
                                           {
                                               "tipo":  "Pensión completa",
                                               "hotel":  "La Gran Vía Hotel",
                                               "estrellas":  3,
-                                              "precio":  1154,
+                                              "precio":  1157,
                                               "codigo":  "CA6"
                                           }
                                       ]
@@ -137,48 +137,48 @@
                                   ],
                          "desc":  "El mar de los siete colores, Johnny Cay y uno de los Caribes más accesibles.",
                          "incluye":  "Vuelo ida y vuelta + 7 noches",
-                         "salida":  "Salida 12/04/2027 desde Buenos Aires, regreso 19/04",
+                         "salida":  "Salida 05/04/2027 desde Buenos Aires, regreso 12/04",
                          "opciones":  [
                                           {
                                               "tipo":  "Apartamento",
                                               "hotel":  "Charming 2-bedroom Apartment in Punta Hansa",
                                               "estrellas":  2,
-                                              "precio":  787,
+                                              "precio":  840,
                                               "codigo":  "SA1"
                                           },
                                           {
                                               "tipo":  "Hotel solo alojamiento",
-                                              "hotel":  "Posada Cultural Bahía Sonora",
-                                              "estrellas":  0,
-                                              "precio":  727,
+                                              "hotel":  "Feyajoma San Andrés Islas",
+                                              "estrellas":  3,
+                                              "precio":  752,
                                               "codigo":  "SA2"
                                           },
                                           {
                                               "tipo":  "Hotel con desayuno",
                                               "hotel":  "Casa Sun Day Hotel Boutique",
                                               "estrellas":  2,
-                                              "precio":  804,
+                                              "precio":  874,
                                               "codigo":  "SA3"
                                           },
                                           {
                                               "tipo":  "Media pensión",
                                               "hotel":  "Hotel Isla Bonita",
                                               "estrellas":  4,
-                                              "precio":  988,
+                                              "precio":  1070,
                                               "codigo":  "SA4"
                                           },
                                           {
                                               "tipo":  "Pensión completa",
                                               "hotel":  "Hotel Isla Bonita",
                                               "estrellas":  4,
-                                              "precio":  1080,
+                                              "precio":  1156,
                                               "codigo":  "SA5"
                                           },
                                           {
                                               "tipo":  "All inclusive",
                                               "hotel":  "Decameron San Luis",
                                               "estrellas":  3,
-                                              "precio":  1146,
+                                              "precio":  1260,
                                               "codigo":  "SA6"
                                           }
                                       ]
@@ -202,42 +202,42 @@
                                               "tipo":  "Apartamento",
                                               "hotel":  "Aruba Cunucu Residence",
                                               "estrellas":  3,
-                                              "precio":  1075,
+                                              "precio":  1097,
                                               "codigo":  "AR1"
                                           },
                                           {
                                               "tipo":  "Hotel solo alojamiento",
                                               "hotel":  "Juanedu Suites",
                                               "estrellas":  3,
-                                              "precio":  1038,
+                                              "precio":  1066,
                                               "codigo":  "AR2"
                                           },
                                           {
                                               "tipo":  "Hotel con desayuno",
-                                              "hotel":  "Aruba Blue Village",
-                                              "estrellas":  0,
-                                              "precio":  1189,
+                                              "hotel":  "Victoria City Hotel",
+                                              "estrellas":  2,
+                                              "precio":  1299,
                                               "codigo":  "AR3"
                                           },
                                           {
                                               "tipo":  "All inclusive",
                                               "hotel":  "Divi Dutch Village Beach Resort",
                                               "estrellas":  4,
-                                              "precio":  2731,
+                                              "precio":  2762,
                                               "codigo":  "AR4"
                                           },
                                           {
                                               "tipo":  "Media pensión",
                                               "hotel":  "Eagle Aruba Resort",
                                               "estrellas":  3,
-                                              "precio":  2663,
+                                              "precio":  2718,
                                               "codigo":  "AR5"
                                           },
                                           {
                                               "tipo":  "Pensión completa",
                                               "hotel":  "Eagle Aruba Resort",
                                               "estrellas":  3,
-                                              "precio":  2914,
+                                              "precio":  3046,
                                               "codigo":  "AR6"
                                           }
                                       ]
@@ -256,13 +256,13 @@
                                   ],
                          "desc":  "Las casitas de colores de Willemstad, playas escondidas y snorkel de primer nivel.",
                          "incluye":  "Vuelo ida y vuelta + 7 noches",
-                         "salida":  "Salida 12/04/2027 desde Buenos Aires, regreso 19/04",
+                         "salida":  "Salida 05/04/2027 desde Buenos Aires, regreso 12/04",
                          "opciones":  [
                                           {
                                               "tipo":  "Hotel solo alojamiento",
-                                              "hotel":  "Eve's Residence",
+                                              "hotel":  "Eve\u0027s Residence",
                                               "estrellas":  2,
-                                              "precio":  889,
+                                              "precio":  900,
                                               "codigo":  "CU1"
                                           },
                                           {
@@ -276,14 +276,14 @@
                                               "tipo":  "Hotel con desayuno",
                                               "hotel":  "Delynne Boutique Hotel",
                                               "estrellas":  3,
-                                              "precio":  1084,
+                                              "precio":  1192,
                                               "codigo":  "CU3"
                                           },
                                           {
                                               "tipo":  "All inclusive",
                                               "hotel":  "Kunuku Resort All Inclusive",
                                               "estrellas":  4,
-                                              "precio":  1822,
+                                              "precio":  1664,
                                               "codigo":  "CU4"
                                           },
                                           {
@@ -313,42 +313,42 @@
                                               "tipo":  "Hotel solo alojamiento",
                                               "hotel":  "AKBAL Playa - Beach Zone",
                                               "estrellas":  2,
-                                              "precio":  831,
+                                              "precio":  890,
                                               "codigo":  "PD1"
                                           },
                                           {
                                               "tipo":  "Hotel con desayuno",
                                               "hotel":  "BALAM Playa",
                                               "estrellas":  2,
-                                              "precio":  846,
+                                              "precio":  904,
                                               "codigo":  "PD2"
                                           },
                                           {
                                               "tipo":  "Apartamento",
                                               "hotel":  "AKBAL Playa - Beach Zone",
                                               "estrellas":  2,
-                                              "precio":  831,
+                                              "precio":  890,
                                               "codigo":  "PD3"
                                           },
                                           {
                                               "tipo":  "Pensión completa",
-                                              "hotel":  "Tukan Hotel Playa del Carmen",
-                                              "estrellas":  4,
-                                              "precio":  1076,
+                                              "hotel":  "Hotel MX Portal Maya",
+                                              "estrellas":  3,
+                                              "precio":  1121,
                                               "codigo":  "PD4"
                                           },
                                           {
                                               "tipo":  "All inclusive",
                                               "hotel":  "Allegro Playacar",
                                               "estrellas":  0,
-                                              "precio":  1318,
+                                              "precio":  1386,
                                               "codigo":  "PD5"
                                           },
                                           {
                                               "tipo":  "Media pensión",
-                                              "hotel":  "Mahekal Beach Resort",
-                                              "estrellas":  4,
-                                              "precio":  1416,
+                                              "hotel":  "Petit Lafitte Beach Front Hotel \u0026 Bungalows",
+                                              "estrellas":  3,
+                                              "precio":  1456,
                                               "codigo":  "PD6"
                                           }
                                       ]
@@ -365,72 +365,42 @@
                                   ],
                          "desc":  "La zona hotelera frente al Caribe, Isla Mujeres y la mejor noche de México.",
                          "incluye":  "Vuelo ida y vuelta + 7 noches",
-                         "salida":  "Salida 08/03/2027 desde Buenos Aires, regreso 15/03",
+                         "salida":  "Salida 07/06/2027 desde Buenos Aires, regreso 14/06",
                          "opciones":  [
                                           {
                                               "tipo":  "Hotel solo alojamiento",
-                                              "hotel":  "Ambiance Suites Cancún",
-                                              "estrellas":  4,
-                                              "precio":  866,
+                                              "hotel":  "Hotel HC Internacional",
+                                              "estrellas":  3,
+                                              "precio":  960,
                                               "codigo":  "CN1"
                                           },
                                           {
                                               "tipo":  "Hotel con desayuno",
                                               "hotel":  "LolHa Hotel Boutique",
                                               "estrellas":  0,
-                                              "precio":  872,
+                                              "precio":  991,
                                               "codigo":  "CN2"
                                           },
                                           {
                                               "tipo":  "All inclusive",
-                                              "hotel":  "Hotel Dos Playas Faranda",
-                                              "estrellas":  3,
-                                              "precio":  1367,
+                                              "hotel":  "Flamingo Cancún All Inclusive",
+                                              "estrellas":  4,
+                                              "precio":  1402,
                                               "codigo":  "CN3"
                                           },
                                           {
                                               "tipo":  "Media pensión",
-                                              "hotel":  "Krystal Urban Cancún & Beach Club",
+                                              "hotel":  "Krystal Urban Cancún \u0026 Beach Club",
                                               "estrellas":  4,
-                                              "precio":  1287,
+                                              "precio":  1351,
                                               "codigo":  "CN4"
                                           },
                                           {
                                               "tipo":  "Pensión completa",
-                                              "hotel":  "Hotel Emporio Cancún",
-                                              "estrellas":  5,
-                                              "precio":  1903,
-                                              "codigo":  "CN5"
-                                          }
-                                      ]
-                     },
-                     {
-                         "id":  "costa-rica",
-                         "region":  "caribe",
-                         "nombre":  "Costa Rica",
-                         "pais":  "Centroamérica",
-                         "foto":  "1536708880921-03a9306ec47d",
-                         "credito":  "Atanas Malamov",
-                         "tags":  [
-                                      "Naturaleza"
-                                  ],
-                         "desc":  "Circuito Jardín Salvaje: volcanes, selva y naturaleza en estado puro.",
-                         "incluye":  "Vuelos Copa + 7 noches, traslados y asistencia",
-                         "salida":  "Salidas hasta noviembre 2026 desde Buenos Aires o Córdoba",
-                         "opciones":  [
-                                          {
-                                              "tipo":  "Circuito en hoteles 3★",
-                                              "hotel":  "Jardín Salvaje",
-                                              "estrellas":  3,
-                                              "precio":  1980,
-                                              "codigo":  "CR1"
-                                          },
-                                          {
-                                              "tipo":  "Circuito en hoteles 4★",
-                                              "hotel":  "Jardín Salvaje",
+                                              "hotel":  "Hotel NYX Cancún",
                                               "estrellas":  4,
-                                              "precio":  2420,
-                                              "codigo":  "CR2"
+                                              "precio":  1693,
+                                              "codigo":  "CN5"
                                           }
                                       ]
                      },
@@ -452,14 +422,14 @@
                                               "tipo":  "Apartamento",
                                               "hotel":  "Anya Apartments Caribbean",
                                               "estrellas":  4,
-                                              "precio":  1590,
+                                              "precio":  1577,
                                               "codigo":  "BY1"
                                           },
                                           {
                                               "tipo":  "Hotel con desayuno",
                                               "hotel":  "Casual Green Village Bayahibe by Casual Hoteles",
                                               "estrellas":  3,
-                                              "precio":  1663,
+                                              "precio":  1647,
                                               "codigo":  "BY2"
                                           },
                                           {
@@ -473,7 +443,7 @@
                                               "tipo":  "All inclusive familiar",
                                               "hotel":  "Sunscape Dominicus",
                                               "estrellas":  4,
-                                              "precio":  2530,
+                                              "precio":  2402,
                                               "codigo":  "BY4"
                                           }
                                       ]
@@ -659,27 +629,27 @@
                                   ],
                          "desc":  "La puerta de entrada a Europa: arte, tapas y una vida nocturna única.",
                          "incluye":  "Vuelo ida y vuelta + 7 noches",
-                         "salida":  "Salida 05/04/2027 desde Buenos Aires, regreso 12/04",
+                         "salida":  "Salida 08/03/2027 desde Buenos Aires, regreso 15/03",
                          "opciones":  [
                                           {
                                               "tipo":  "Hotel solo alojamiento",
                                               "hotel":  "Hostal Avenida 57",
                                               "estrellas":  2,
-                                              "precio":  1234,
+                                              "precio":  1127,
                                               "codigo":  "MD1"
                                           },
                                           {
                                               "tipo":  "Hotel solo alojamiento",
-                                              "hotel":  "NH Alcorcón",
-                                              "estrellas":  4,
-                                              "precio":  1303,
+                                              "hotel":  "ibis Madrid Alcorcón Tresaguas",
+                                              "estrellas":  2,
+                                              "precio":  1177,
                                               "codigo":  "MD2"
                                           },
                                           {
                                               "tipo":  "Hotel con desayuno",
                                               "hotel":  "Complutense",
                                               "estrellas":  2,
-                                              "precio":  1339,
+                                              "precio":  1203,
                                               "codigo":  "MD3"
                                           }
                                       ]
@@ -730,7 +700,7 @@
                                               "tipo":  "Hotel con desayuno",
                                               "hotel":  "Pestana Rio Atlântica, Copacabana",
                                               "estrellas":  0,
-                                              "precio":  1843,
+                                              "precio":  1664,
                                               "codigo":  "RJ5"
                                           },
                                           {
@@ -795,7 +765,7 @@
                                               "tipo":  "Pousada con desayuno",
                                               "hotel":  "Pousada Dos Reis · 10 al 17/1",
                                               "estrellas":  0,
-                                              "precio":  1666,
+                                              "precio":  1414,
                                               "codigo":  "BZ3"
                                           },
                                           {
@@ -821,14 +791,14 @@
                                           },
                                           {
                                               "tipo":  "Hotel boutique con desayuno",
-                                              "hotel":  "Vila da Santa Hotel Boutique & Spa · 10 al 17/1",
+                                              "hotel":  "Vila da Santa Hotel Boutique \u0026 Spa · 10 al 17/1",
                                               "estrellas":  0,
                                               "precio":  2805,
                                               "codigo":  "BZ7"
                                           },
                                           {
                                               "tipo":  "Resort con desayuno",
-                                              "hotel":  "Zendaya Resort Beach Sport & Spa · 10 al 17/1",
+                                              "hotel":  "Zendaya Resort Beach Sport \u0026 Spa · 10 al 17/1",
                                               "estrellas":  0,
                                               "precio":  5401,
                                               "codigo":  "BZ8"
@@ -847,13 +817,13 @@
                                   ],
                          "desc":  "Tranvías amarillos, miradores y fado entre Alfama y el Barrio Alto.",
                          "incluye":  "Vuelo ida y vuelta + 7 noches",
-                         "salida":  "Salida 10/05/2027 desde Buenos Aires, regreso 17/05",
+                         "salida":  "Salida 08/03/2027 desde Buenos Aires, regreso 15/03",
                          "opciones":  [
                                           {
                                               "tipo":  "Hotel con desayuno",
                                               "hotel":  "Pensão Praça da Figueira",
                                               "estrellas":  3,
-                                              "precio":  1454,
+                                              "precio":  1298,
                                               "codigo":  "LS1"
                                           }
                                       ]
@@ -870,13 +840,13 @@
                                   ],
                          "desc":  "Gaudí, la Rambla y el Mediterráneo, en una ciudad para recorrer a pie.",
                          "incluye":  "Vuelo ida y vuelta + 7 noches",
-                         "salida":  "Salida 10/05/2027 desde Buenos Aires, regreso 17/05",
+                         "salida":  "Salida 12/04/2027 desde Buenos Aires, regreso 19/04",
                          "opciones":  [
                                           {
                                               "tipo":  "Hotel solo alojamiento",
-                                              "hotel":  "Hostal River",
+                                              "hotel":  "Hostal Radio",
                                               "estrellas":  2,
-                                              "precio":  1583,
+                                              "precio":  1581,
                                               "codigo":  "BC1"
                                           }
                                       ]
@@ -893,13 +863,13 @@
                                   ],
                          "desc":  "El Coliseo, el Vaticano y la Fontana di Trevi, a pie por el centro histórico.",
                          "incluye":  "Vuelo ida y vuelta + 7 noches",
-                         "salida":  "Salida 01/03/2027 desde Buenos Aires, regreso 08/03",
+                         "salida":  "Salida 08/03/2027 desde Buenos Aires, regreso 15/03",
                          "opciones":  [
                                           {
                                               "tipo":  "Habitación doble, con desayuno",
-                                              "hotel":  "Alba Hotel Torre Maura",
+                                              "hotel":  "Hotel Chopin",
                                               "estrellas":  3,
-                                              "precio":  1476,
+                                              "precio":  1546,
                                               "codigo":  "RM1"
                                           }
                                       ]
@@ -920,9 +890,9 @@
                          "opciones":  [
                                           {
                                               "tipo":  "Estudio, solo alojamiento",
-                                              "hotel":  "Séjours & Affaires Pantin Charles de Gaulle",
+                                              "hotel":  "Séjours \u0026 Affaires Pantin Charles de Gaulle",
                                               "estrellas":  0,
-                                              "precio":  1346,
+                                              "precio":  1534,
                                               "codigo":  "PA1"
                                           }
                                       ]
@@ -970,8 +940,8 @@
                        "iata":  "CUN",
                        "aerolinea":  "LATAM",
                        "escalas":  "1 escala",
-                       "fechas":  "8 al 15 de marzo 2027",
-                       "precio":  678
+                       "fechas":  "7 al 14 de junio 2027",
+                       "precio":  787
                    },
                    {
                        "codigo":  "VU3",
@@ -981,7 +951,7 @@
                        "aerolinea":  "LATAM",
                        "escalas":  "1 escala",
                        "fechas":  "31 de mayo al 7 de junio 2027",
-                       "precio":  613
+                       "precio":  644
                    },
                    {
                        "codigo":  "VU4",
@@ -990,8 +960,8 @@
                        "iata":  "CTG",
                        "aerolinea":  "LATAM",
                        "escalas":  "1 escala",
-                       "fechas":  "8 al 15 de marzo 2027",
-                       "precio":  579
+                       "fechas":  "5 al 12 de abril 2027",
+                       "precio":  640
                    },
                    {
                        "codigo":  "VU5",
@@ -1000,8 +970,8 @@
                        "iata":  "ADZ",
                        "aerolinea":  "LATAM",
                        "escalas":  "2 escalas",
-                       "fechas":  "12 al 19 de abril 2027",
-                       "precio":  567
+                       "fechas":  "5 al 12 de abril 2027",
+                       "precio":  637
                    },
                    {
                        "codigo":  "VU6",
@@ -1010,18 +980,18 @@
                        "iata":  "CUR",
                        "aerolinea":  "Aerolíneas Argentinas",
                        "escalas":  "directo",
-                       "fechas":  "12 al 19 de abril 2027",
-                       "precio":  718
+                       "fechas":  "5 al 12 de abril 2027",
+                       "precio":  719
                    },
                    {
                        "codigo":  "VU7",
                        "region":  "brasil",
                        "destino":  "Río de Janeiro",
                        "iata":  "RIO",
-                       "aerolinea":  "Aerolíneas Argentinas",
+                       "aerolinea":  "Gol",
                        "escalas":  "directo",
-                       "fechas":  "10 al 17 de mayo 2027",
-                       "precio":  355
+                       "fechas":  "19 al 26 de abril 2027",
+                       "precio":  288
                    },
                    {
                        "codigo":  "VU8",
@@ -1031,17 +1001,17 @@
                        "aerolinea":  "JetSMART",
                        "escalas":  "directo",
                        "fechas":  "19 al 26 de abril 2027",
-                       "precio":  332
+                       "precio":  347
                    },
                    {
                        "codigo":  "VU9",
                        "region":  "brasil",
                        "destino":  "Salvador de Bahía",
                        "iata":  "SSA",
-                       "aerolinea":  "Gol",
+                       "aerolinea":  "LATAM",
                        "escalas":  "1 escala",
-                       "fechas":  "8 al 15 de marzo 2027",
-                       "precio":  466
+                       "fechas":  "12 al 19 de abril 2027",
+                       "precio":  562
                    },
                    {
                        "codigo":  "VU10",
@@ -1051,67 +1021,67 @@
                        "aerolinea":  "JetSMART",
                        "escalas":  "directo",
                        "fechas":  "12 al 19 de abril 2027",
-                       "precio":  559
+                       "precio":  560
                    },
                    {
                        "codigo":  "VU11",
                        "region":  "eeuu",
                        "destino":  "Miami",
                        "iata":  "MIA",
-                       "aerolinea":  "Aerolíneas Argentinas",
+                       "aerolinea":  "American Airlines",
                        "escalas":  "directo",
-                       "fechas":  "7 al 14 de junio 2027",
-                       "precio":  733
+                       "fechas":  "1 al 8 de marzo 2027",
+                       "precio":  761
                    },
                    {
                        "codigo":  "VU12",
                        "region":  "eeuu",
                        "destino":  "Orlando",
                        "iata":  "MCO",
-                       "aerolinea":  "Delta Air Lines",
+                       "aerolinea":  "Copa Airlines",
                        "escalas":  "1 escala",
                        "fechas":  "8 al 15 de marzo 2027",
-                       "precio":  832
+                       "precio":  788
                    },
                    {
                        "codigo":  "VU13",
                        "region":  "eeuu",
                        "destino":  "Nueva York",
                        "iata":  "NYC",
-                       "aerolinea":  "LATAM",
+                       "aerolinea":  "Avianca",
                        "escalas":  "1 escala",
-                       "fechas":  "12 al 19 de abril 2027",
-                       "precio":  1064
+                       "fechas":  "8 al 15 de marzo 2027",
+                       "precio":  924
                    },
                    {
                        "codigo":  "VU14",
                        "region":  "europa",
                        "destino":  "Madrid",
                        "iata":  "MAD",
-                       "aerolinea":  "LATAM",
+                       "aerolinea":  "Avianca",
                        "escalas":  "1 escala",
-                       "fechas":  "5 al 12 de abril 2027",
-                       "precio":  982
+                       "fechas":  "8 al 15 de marzo 2027",
+                       "precio":  920
                    },
                    {
                        "codigo":  "VU17",
                        "region":  "europa",
                        "destino":  "Lisboa",
                        "iata":  "LIS",
-                       "aerolinea":  "Gol",
+                       "aerolinea":  "LATAM",
                        "escalas":  "1 escala",
-                       "fechas":  "10 al 17 de mayo 2027",
-                       "precio":  1132
+                       "fechas":  "8 al 15 de marzo 2027",
+                       "precio":  1022
                    },
                    {
                        "codigo":  "VU18",
                        "region":  "europa",
                        "destino":  "Barcelona",
                        "iata":  "BCN",
-                       "aerolinea":  "LATAM",
-                       "escalas":  "2 escalas",
-                       "fechas":  "10 al 17 de mayo 2027",
-                       "precio":  1161
+                       "aerolinea":  "Avianca",
+                       "escalas":  "1 escala",
+                       "fechas":  "12 al 19 de abril 2027",
+                       "precio":  1210
                    },
                    {
                        "codigo":  "VU19",
@@ -1120,7 +1090,7 @@
                        "iata":  "ROM",
                        "aerolinea":  "ITA Airways",
                        "escalas":  "directo",
-                       "fechas":  "1 al 8 de marzo 2027",
+                       "fechas":  "8 al 15 de marzo 2027",
                        "precio":  1232
                    },
                    {
@@ -1130,8 +1100,8 @@
                        "iata":  "PAR",
                        "aerolinea":  "Avianca",
                        "escalas":  "1 escala",
-                       "fechas":  "12 al 19 de abril 2027",
-                       "precio":  1136
+                       "fechas":  "7 al 14 de junio 2027",
+                       "precio":  1302
                    },
                    {
                        "codigo":  "VU21",
@@ -1141,7 +1111,7 @@
                        "aerolinea":  "Avianca",
                        "escalas":  "1 escala",
                        "fechas":  "8 al 15 de marzo 2027",
-                       "precio":  1458
+                       "precio":  1310
                    },
                    {
                        "codigo":  "VU22",
@@ -1150,28 +1120,28 @@
                        "iata":  "DXB",
                        "aerolinea":  "Ethiopian Airlines",
                        "escalas":  "1 escala",
-                       "fechas":  "9 al 16 de agosto 2027",
-                       "precio":  1384
+                       "fechas":  "12 al 19 de julio 2027",
+                       "precio":  1352
                    },
                    {
                        "codigo":  "VU23",
                        "region":  "asia",
                        "destino":  "Singapur",
                        "iata":  "SIN",
-                       "aerolinea":  "Ethiopian Airlines",
+                       "aerolinea":  "United Airlines",
                        "escalas":  "2 escalas",
-                       "fechas":  "10 al 17 de mayo 2027",
-                       "precio":  1928
+                       "fechas":  "12 al 19 de abril 2027",
+                       "precio":  2370
                    },
                    {
                        "codigo":  "VU24",
                        "region":  "asia",
                        "destino":  "Tokio",
                        "iata":  "TYO",
-                       "aerolinea":  "Turkish Airlines",
-                       "escalas":  "1 escala",
-                       "fechas":  "15 al 22 de febrero 2027",
-                       "precio":  1951
+                       "aerolinea":  "LATAM",
+                       "escalas":  "2 escalas",
+                       "fechas":  "7 al 14 de junio 2027",
+                       "precio":  2057
                    },
                    {
                        "codigo":  "VU25",
@@ -1181,7 +1151,7 @@
                        "aerolinea":  "Ethiopian Airlines",
                        "escalas":  "1 escala",
                        "fechas":  "10 al 17 de mayo 2027",
-                       "precio":  1773
+                       "precio":  1892
                    }
                ],
     "grupales":  [
