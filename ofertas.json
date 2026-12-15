@@ -1,5 +1,5 @@
 {
-    "actualizado":  "7 de diciembre de 2026",
+    "actualizado":  "13 de diciembre de 2026",
     "referencia":  "Cada destino muestra su salida más barata de 7 noches desde Buenos Aires",
     "whatsapp":  "5492314551744",
     "instagram":  "marcileseviajes",
@@ -978,10 +978,10 @@
                        "region":  "caribe",
                        "destino":  "Curazao",
                        "iata":  "CUR",
-                       "aerolinea":  "Aerolíneas Argentinas",
-                       "escalas":  "directo",
+                       "aerolinea":  "Copa Airlines",
+                       "escalas":  "1 escala",
                        "fechas":  "5 al 12 de abril 2027",
-                       "precio":  719
+                       "precio":  778
                    },
                    {
                        "codigo":  "VU7",
@@ -1021,7 +1021,7 @@
                        "aerolinea":  "JetSMART",
                        "escalas":  "directo",
                        "fechas":  "12 al 19 de abril 2027",
-                       "precio":  560
+                       "precio":  576
                    },
                    {
                        "codigo":  "VU11",
@@ -1038,10 +1038,10 @@
                        "region":  "eeuu",
                        "destino":  "Orlando",
                        "iata":  "MCO",
-                       "aerolinea":  "Copa Airlines",
+                       "aerolinea":  "Delta",
                        "escalas":  "1 escala",
                        "fechas":  "8 al 15 de marzo 2027",
-                       "precio":  788
+                       "precio":  832
                    },
                    {
                        "codigo":  "VU13",
@@ -1071,7 +1071,7 @@
                        "aerolinea":  "LATAM",
                        "escalas":  "1 escala",
                        "fechas":  "8 al 15 de marzo 2027",
-                       "precio":  1022
+                       "precio":  987
                    },
                    {
                        "codigo":  "VU18",
@@ -1088,10 +1088,10 @@
                        "region":  "europa",
                        "destino":  "Roma",
                        "iata":  "ROM",
-                       "aerolinea":  "ITA Airways",
-                       "escalas":  "directo",
+                       "aerolinea":  "Iberia",
+                       "escalas":  "1 escala",
                        "fechas":  "8 al 15 de marzo 2027",
-                       "precio":  1232
+                       "precio":  1290
                    },
                    {
                        "codigo":  "VU20",
@@ -1118,10 +1118,10 @@
                        "region":  "asia",
                        "destino":  "Dubái",
                        "iata":  "DXB",
-                       "aerolinea":  "Ethiopian Airlines",
-                       "escalas":  "1 escala",
-                       "fechas":  "12 al 19 de julio 2027",
-                       "precio":  1352
+                       "aerolinea":  "Emirates",
+                       "escalas":  "parada técnica en Río",
+                       "fechas":  "8 al 15 de marzo 2027",
+                       "precio":  1636
                    },
                    {
                        "codigo":  "VU23",
@@ -1141,17 +1141,17 @@
                        "aerolinea":  "LATAM",
                        "escalas":  "2 escalas",
                        "fechas":  "7 al 14 de junio 2027",
-                       "precio":  2057
+                       "precio":  2025
                    },
                    {
                        "codigo":  "VU25",
                        "region":  "asia",
                        "destino":  "Bangkok",
                        "iata":  "BKK",
-                       "aerolinea":  "Ethiopian Airlines",
-                       "escalas":  "1 escala",
+                       "aerolinea":  "Aerolíneas Argentinas y Emirates",
+                       "escalas":  "2 escalas",
                        "fechas":  "10 al 17 de mayo 2027",
-                       "precio":  1892
+                       "precio":  2383
                    }
                ],
     "grupales":  [
@@ -1214,7 +1214,7 @@
                          "desc":  "7 noches en Dubái y 3 en Abu Dhabi, con safari en 4x4 por el desierto, cena en barco dhow y la Gran Mezquita.",
                          "duracion":  "12 días · 10 noches",
                          "incluye":  "Vuelos Emirates con valija, hoteles con desayuno, traslados, excursiones y asistencia al viajero",
-                         "salida":  "Salidas 2027: 12 de enero y 21 de marzo",
+                         "salida":  "Salidas 2027: 12 de enero, 21 de marzo y 9 de octubre",
                          "opciones":  [
                                           {
                                               "tipo":  "Hoteles 4★ con desayuno buffet",
